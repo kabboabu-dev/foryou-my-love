@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hearts"></div>
+
+<header class="hero">
+    <div class="floating-hearts"></div>
+
+    <div class="hero-card">
+        <h1>Hey Love ❤️</h1>
+        <p class="subtitle">This page exists because you mean everything to me</p>
+
+        <div class="divider">
+            <span>💖</span>
+        </div>
+
+        <p class="tagline">
+            Scroll slowly…  
+            I made this with my heart, just for you.
+        </p>
+    </div>
+</header>
+
+
+<section class="love fade-in">
+    <section class="love-section">
+    <div class="love-box">
+        <div class="heart">❤️</div>
+
+        <h2>Why I Love You</h2>
+
+        <p>
+            I love you because you accepted me just the way I am.
+            You helped me to be a better person.
+            And I know I have made mistakes, had quarrels with you.
+            But you still talk to me. Thank you re.
+            You are always my love re.
+        </p>
+    </div>
+</section>
+
+</section>
+
+<section class="memories-section">
+    <h2>Our Memories 📸</h2>
+
+    <div class="memory-cards">
+
+        <div class="card" onclick="openChat('valentine')">
+            <img src="photo.jpeg" alt="Valentine">
+            <p>Why I Should Be Your Valentine 💘</p>
+        </div>
+
+        <div class="card" onclick="openChat('spend')">
+            <img src="photo.jpeg" alt="Spending Valentine">
+            <p>How I’ll Spend Valentine With You 💝</p>
+        </div>
+
+        <div class="card" onclick="openChat('future')">
+            <img src="photo.jpeg" alt="Future">
+            <p>My Future Plans With You 💍</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Chat Popup -->
+<div class="chat-overlay" id="chatOverlay" onclick="closeChat()"></div>
+
+<div class="chat-box" id="chatBox">
+    <div class="chat-header">
+        <span id="chatTitle"></span>
+        <button onclick="closeChat()">✖</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages"></div>
+</div>
+
+
+<section class="secret-section">
+    <button class="open-btn" onclick="openHeart()">💌 Open My Heart</button>
+</section>
+
+<!-- Overlay -->
+<div class="popup-overlay" id="popupOverlay" onclick="closeHeart()"></div>
+
+<!-- Popup -->
+<div class="heart-popup" id="heartPopup">
+    <span class="close-btn" onclick="closeHeart()">✖</span>
+
+    <h3>From My Heart ❤️</h3>
+    <p>
+        All I want is to make you feel the most happy with me
+    </p>
+</div>
+
+<section class="voice-section">
+    <button class="voice-btn" onclick="openVoice()">🎙️ Listen to My Voice</button>
+</section>
+
+<!-- Voice Popup -->
+<div class="popup-overlay" id="voiceOverlay" onclick="closeVoice()"></div>
+
+<div class="voice-popup" id="voicePopup">
+    <span class="close-btn" onclick="closeVoice()">✖</span>
+
+    <h3>Just for You ❤️</h3>
+    <p>Close your eyes and listen…</p>
+
+    <audio id="voiceAudio">
+        <source src="voice.mp4" type="audio/mpeg">
+    </audio>
+</div>
+
+<section class="links fade-in">
+    <h2>Us 🔗</h2>
+    <a href="https://open.spotify.com/playlist/776Qk63zgyANcjCowwrARS?si=aZfriB3FSp-UF8juqez9Zg&pi=3WiT3L00QqOe8" target="_blank">🎵 Our Playlist</a>
+    <a href="https://www.instagram.com/meandyoutogether_1divided0?igsh=ZnNuOXNja2wwbGox&utm_source=qr" target="_blank">📸 Our Moments</a>
+</section>
+
+<section class="proposal fade-in">
+    <h2>So…</h2>
+    <button class="yes" onclick="sayYes()">Will you be my Valantine? 💖</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
